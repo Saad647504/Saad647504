@@ -2,9 +2,17 @@
 
 ### Computer engineering student at uOttawa
 
-I spent 2026 at Bombardier, building internal apps for the team that manages aircraft service bulletins. Now I'm looking for a software internship for summer 2027.
+I like building things people end up using. I spent 2026 at Bombardier, building internal apps for the team that manages aircraft service bulletins. Now I'm looking for a software internship for summer 2027.
 
-**[Portfolio](https://saad647504.github.io/my-portfolio/)** · [LinkedIn](https://www.linkedin.com/in/saad-bachaoui-b1323633b) · [Email](mailto:sbach081@uottawa.ca)
+**[Portfolio](https://saad647504.github.io/my-portfolio/)** · [Résumé](https://saad647504.github.io/my-portfolio/assets/Saad-Bachaoui-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/saad-bachaoui-b1323633b) · [Email](mailto:sbach081@uottawa.ca)
+
+### At Bombardier
+
+- Added 20+ features to SB Vault, the app that took the team's bulletins out of spreadsheets.
+- Cleaned and combined 36,000+ rows of old data for the move.
+- Built a project tracker on my own. My 5-person team adopted it for 13 projects.
+
+### Projects
 
 <table>
 <tr>
@@ -32,3 +40,16 @@ A circuit that tells a computer when a light changes.<br>
 </td>
 </tr>
 </table>
+
+### What I work with
+
+**Languages:** TypeScript, JavaScript, Python, SQL, VHDL<br>
+**Web:** React, Next.js, Node.js, Express, Socket.IO<br>
+**Data:** PostgreSQL, Prisma, Firebase<br>
+**Testing:** Playwright, Vitest, GitHub Actions<br>
+**At work:** Power Apps, Power Automate, Power Query, Power BI<br>
+**I speak:** English, French, Arabic
+
+### Next
+
+A decoder for the radio signals that planes send to say where they are.
