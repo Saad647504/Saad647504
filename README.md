@@ -8,6 +8,15 @@ I spent 2026 at Bombardier, building internal apps for the team that manages air
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<h3>Valex</h3>
+A task board for teams. Move a task, and everyone sees it move.<br>
+<sub>TypeScript, Next.js, Express, Socket.IO, PostgreSQL</sub><br><br>
+<a href="https://valex-delta.vercel.app"><img src="valex.webp" width="100%" alt="Two people on the same board. A card moved on one screen moves on the other"></a><br>
+<b><a href="https://valex-delta.vercel.app">Try it</a></b> · <a href="https://github.com/Saad647504/valex">Code</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>ProcrastiMate</h3>
 A focus timer. Your brain fills up while you work.<br>
@@ -23,10 +32,3 @@ A circuit that tells a computer when a light changes.<br>
 </td>
 </tr>
 </table>
-
-### Valex
-
-A task board for teams. Move a task, and everyone sees it move.<br>
-<sub>TypeScript, Next.js, Express, Socket.IO, PostgreSQL</sub>
-
-**[Try it](https://valex-delta.vercel.app)** · [Code](https://github.com/Saad647504/valex)
